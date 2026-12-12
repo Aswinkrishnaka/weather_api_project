@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentt</title>
+</head>
+<body  style="background-color: rgb(70, 178, 142);">
+    <h2 style="background-color: beige;color: black;">{{student.name}} 's Report</h2>
+    <ul>
+    {% for m in student.marks %}    
+        <li>Marks: {{m}}</li>
+    {% endfor %}
+
+    </ul>
+    <p style="background-color: rgb(21, 22, 22) ; color: bisque;">Total: {{(student.marks | sum)}}</p>
+    <p>Average: {{ (student.marks | sum)/ (student.marks | length) }}</p>
+</body>
+    
+</body>
+</html>

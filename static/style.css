@@ -1,0 +1,101 @@
+/* body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(215, 140, 18);
+    padding: 30px;
+}
+
+h2{
+    color: rgb(2, 2, 33);
+}
+table{
+    border-collapse:collapse ;
+    background: rgb(236, 229, 229);
+}
+th, td {
+    padding: 10px 15px;
+
+}
+
+a {
+    text-decoration: none;
+    color: rgb(151, 223, 17);
+
+} */
+
+*{ box-sizing: border-box;
+margin: 0;
+padding: 0;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;}
+body{
+    background: linear-gradient(135deg,#7f68f3,#37e6ef);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;}
+.container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;}
+.card{
+    background:white;
+    padding: 35px 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px violet(0,0,0,0.15);
+    width: 320px;
+    text-align: center;}
+
+.card h2{
+    margin-bottom: 20px;
+    color: rgb(9, 9, 60);}    
+.card form{
+    display: flex;
+    flex-direction: column;}
+.card input{
+    padding: 10px 12px;
+    margin-bottom: 15px;
+    border: 1px solid rgb(230, 218, 218);
+    border-radius: 6px;
+    font-size: 14px;}
+.card input:focus{
+    outline: none;
+    border-color: #5038c9;}
+.card button{
+    background:rgb(80, 80, 196) ;
+    color: white(239, 243, 246, 0.159);
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.2s;}
+.card button :hover{
+    background: #37e6ef;}
+.link-text{
+    margin-top: 15px;
+    font-size: 13px;
+    color: rgb(223, 12, 12);}
+.link-text a{
+    color:rgb(9, 9, 60);
+    text-decoration: none;
+    font-weight: bold;}
+.btn-logout{
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 20px;
+    background: red;
+    color: rgb(231, 236, 241);
+    border-radius: 6px;
+    text-decoration: none;}
+.btn-logout:hover{
+
+    background: red;}
+.flash{
+    background: white;
+    color: rgb(236, 0, 0);
+    padding: 10px 15px;
+    border-radius:6px;
+    width: 320px;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 14px;}

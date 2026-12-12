@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body align="center" style bgcolor="lightblue">
+    <h1  align="center" style="background-color: rgb(235, 224, 224); font-style:initial ;">Welcome,{{username}}!</h1>
+    {% if is_admin %}  
+        <p>You have admin access.</p> 
+    {% elif username %}
+         <p>You are logged in as a regular username.</p>
+    {% else %} 
+        <p>Please log in.</p>  
+    {% endif %}          
+
+</body>
+</html>
